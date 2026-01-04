@@ -1,0 +1,9 @@
+PS C:\Users\t0541\git-task> git checkout main
+Already on 'main'
+
+PS C:\Users\t0541\git-task> git merge bug-fix-typo
+Merge made by the 'ort' strategy.
+ file.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+1 file changed
